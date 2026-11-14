@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: grey;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav-menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+
+}
+
+.nav-menu li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    padding: 0px;
+    margin-left: 10px;
+    border-radius:10px ;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+
+
+main{
+    display: block;
+    text-align: center;
+    margin: 40px auto;
+}
+
+.form{
+    width: 440px;
+    min-height: 655px;
+    margin: 0 auto;
+    padding: 20px 0 15px;
+    background-color: white;
+    border: 2px solid rgb(190, 125, 0);
+}
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="password"]{
+    display: block;
+    width: 280px;
+    height: 34px;
+    margin: 13px auto;
+    padding: 5px;
+    border: 1px solid #999;
+    border-radius: 0;
+}
+.form input[type="radio"]{
+    margin: 4px 5px 4px 0;
+}
+.form input[type="checkbox"]{
+    margin: 4px 8px 4px 0;
+}
+
+.form label{
+    font-family: monospace;
+}
+
+.form input[type="radio"] + label{
+    margin-right: 8px;
+}
+#register{
+    display: block;
+    width: 272px;
+    height: 39px;
+    margin: 45px auto 0;
+    padding: 10px;
+    background-color: rgb(255, 166, 0);
+    color: white;
+    border: 0;
+    border-radius: 0;
+    cursor: pointer;
+}
