@@ -52,7 +52,7 @@ main{
     min-height: 655px;
     margin: 0 auto;
     padding: 20px 0 15px;
-    background-color: white;
+    background-color:darkgrey;
     border: 2px solid rgb(190, 125, 0);
 }
 .form input[type="text"],
@@ -91,4 +91,32 @@ main{
     border: 0;
     border-radius: 0;
     cursor: pointer;
+}
+.password-box {
+    position: relative;
+    width: 280px;
+    height: 34px;
+    margin: 13px auto;
+}
+
+.form .password-box input[type="password"],
+.form .password-box input[type="text"] {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 5px 40px 5px 5px; 
+    border: 1px solid #999;
+    border-radius: 0;
+}
+
+.password-box button {
+    position: absolute;
+    top: 50%;
+    right: 6px;
+    transform: translateY(-50%);
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 2px 4px;
 }

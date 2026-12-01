@@ -4,6 +4,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Auto Salloni-LO</title>
     <link rel="stylesheet" href="register.css">
+    <script src="register.js" defer></script>
 </head>
 <body>
     
@@ -34,9 +35,16 @@
             <br>
             <input type="email" placeholder="Email" id="email" required>
             <br>
-            <input type="password" placeholder="Fjalkalimi" id="password" required>
+             <div class="password-box">
+                <input type="password" placeholder="Fjalkalimi" id="password" required>
+                <button type="button" class="shfaq-fshih"  data-target="password">👁</button>
+             </div> 
             <br>
-            <input type="password" placeholder="Rivendos-Fjalkalimin" id="confirmpassword" required>
+             <div class="password-box">
+                <input type="password" placeholder="Rivendos fjalkalimin" id="confirm-password" required>
+                <button type="button" class="shfaq-fshih" data-target="confirm-password">👁</button>
+             </div>
+            
             <br>
             <input type="radio" value="male" name="gender" id="male" />
             <label for="male">Mashkull</label>
