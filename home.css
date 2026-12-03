@@ -85,6 +85,21 @@ main{
     object-fit: contain;
 }
 
+.cars{
+    display: grid;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.car{
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: black;
+}
+
 .footer{
     background-color: #111;
     color: #ccc;
@@ -101,3 +116,25 @@ main{
     margin-bottom: 6px;
 }
 
+.allcars{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.allcars img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.carss{
+    width: 30%;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+}
