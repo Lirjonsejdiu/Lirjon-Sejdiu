@@ -1,0 +1,72 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Salloni-LO</title>
+    <link rel="stylesheet" href="register.css">
+    <script src="register.js" defer></script>
+</head>
+<body>
+    
+    <header class="head">
+        <nav class="navbar">
+            <a class="logo" href="Autosallon.Home.html"><img src="Logo LO.png" alt="Autosallon" srcset="" height="70px" width="70px"></a>
+            <ul class="nav-menu">
+
+                <li><a class="ballina" href="Autosallon.Home.html">Ballina</a></li>
+                <li><a href="vetura.html">Vetura</a></li>
+                <li><a href="rrethnesh.html">Rreth Nesh</a></li>
+                <li><a href="register.html">Regjistrohu</a></li>
+                <li><a href="login.html">Kyçu</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    
+   
+    <main class="main">
+        <form class="form">
+            
+            
+            <input type="text" placeholder="Emri" id="firstname" required> 
+            <br>
+            <input type="text" placeholder="Mbiemri" id="lastname" required>
+            <br>
+            <input type="email" placeholder="Email" id="email" required>
+            <br>
+             <div class="password-box">
+                <input type="password" placeholder="Fjalkalimi" id="password" required>
+                <button type="button" class="shfaq-fshih"  data-target="password">👁</button>
+             </div> 
+            <br>
+             <div class="password-box">
+                <input type="password" placeholder="Rivendos fjalkalimin" id="confirm-password" required>
+                <button type="button" class="shfaq-fshih" data-target="confirm-password">👁</button>
+             </div>
+            
+            <br>
+            <input type="radio" value="male" name="gender" id="male" />
+            <label for="male">Mashkull</label>
+            <input type="radio" value="female" name="gender" id="female" />
+            <label for="female">Femer</label>
+            <br>
+            <input type="checkbox" name="terms" class="checkbox" id="terms" />
+            
+            <label for="terms">Un pajtohem me kushtet dhe termat</label>
+            <br />
+            <input
+            type="checkbox"
+            name="newsletter"
+            class="checkbox"
+            id="newsletter"/>
+           <label for="newsletter">Deshiroj te njoftohem per prurje te reja</label>
+           <br />
+           <button type="submit" id="register">Regjistrohu</button>
+           <br>
+
+        </form>
+    </main>
+    
+</body>
+</html>
