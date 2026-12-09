@@ -10,3 +10,10 @@ butoni.addEventListener("click", function () {
         butoni.textContent = "👁";
     } 
 });    
+
+const kyçuButton = document.getElementById("kyçu");
+
+kyçuButton.addEventListener("submit", function(e) {
+    e.preventDefault();
+    window.location.href = "Autosallon.Home.html";
+});
