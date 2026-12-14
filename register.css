@@ -146,4 +146,124 @@ main{
 }
 
 
+@media screen and (max-width: 1024px) {
 
+    .navbar {
+        padding: 12px 25px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-menu li a {
+        font-size: 16px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 12px 10px;
+        gap: 15px;
+    }
+
+    .navbar .logo img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .nav-menu li a {
+        font-size: 14px;
+        margin-left: 0;
+    }
+
+}
+
+@media screen and (max-width: 1024px) {
+
+    .form {
+        max-width: 90%;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    main {
+        width: 100%;
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    .form {
+        width: 100%;
+        max-width: 440px;
+        min-height: 655px;
+        padding: 20px 10px;
+    }
+
+    .form input[type="text"],
+    .form input[type="email"],
+    .form input[type="password"] {
+        max-width: 90%;
+    }
+
+    .password-box {
+        max-width: 90%;
+    }
+
+    .form label {
+        font-size: 13px;
+    }
+
+    #register {
+        max-width: 90%;
+    }
+
+}
+
+@media screen and (max-width: 1024px) {
+
+    .footer {
+        padding: 35px 25px;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: 30px 15px;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .footer div {
+        width: 100%;
+    }
+
+    .footer h4 {
+        font-size: 17px;
+    }
+
+    .footer p {
+        font-size: 13px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+}

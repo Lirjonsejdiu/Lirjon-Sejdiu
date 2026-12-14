@@ -89,3 +89,127 @@ main h2 {
     color: #fff;
     margin-bottom: 6px;
 }
+
+
+
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        padding: 12px 25px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-menu li a {
+        font-size: 16px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 12px 10px;
+        gap: 15px;
+    }
+
+    .navbar .logo img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .nav-menu li a {
+        font-size: 14px;
+        margin-left: 0;
+    }
+
+}
+
+
+@media screen and (max-width: 1024px) {
+
+    .AboutUs {
+        max-width: 90%;
+    }
+
+    main h2 {
+        font-size: 27px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    main {
+        padding: 25px 10px;
+    }
+
+    main h2 {
+        font-size: 23px;
+        padding: 0 10px;
+    }
+
+    .AboutUs {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .AboutUs p {
+        font-size: 14px;
+        line-height: 1.6;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+
+    .AboutUs span {
+        font-size: 21px;
+    }
+
+}
+
+
+@media screen and (max-width: 1024px) {
+
+    .footer {
+        padding: 35px 25px;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: 30px 15px;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .footer div {
+        width: 100%;
+    }
+
+    .footer h4 {
+        font-size: 17px;
+    }
+
+    .footer p {
+        font-size: 13px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+}

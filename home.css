@@ -71,7 +71,7 @@ main{
     background: #fff;
     border-radius: 12px;
     padding: 30px;
-    width: 70%;
+    width: 80%;
     text-decoration: none;
     color: #222;
     box-shadow: 0 2px 8px rgba(0,0,0,.1);
@@ -184,4 +184,186 @@ main{
 }
 
 
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        padding: 12px 25px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-menu li a {
+        font-size: 16px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 12px 10px;
+        gap: 15px;
+    }
+
+    .navbar .logo img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .nav-menu li a {
+        font-size: 14px;
+        margin-left: 0;
+    }
+
+}
+
+
+@media screen and (max-width: 1024px) {
+
+    .makinat {
+        width: 90%;
+        gap: 35px;
+        flex-wrap: wrap;
+    }
+
+    .makinat img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .allcars {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .car {
+        width: 100%;
+    }
+
+    .car-img {
+        height: 240px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    main {
+        padding: 25px 10px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .makinat {
+        width: 95%;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .makinat img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .allcars {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .car {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .car h3 {
+        font-size: 18px;
+    }
+
+    .car p {
+        font-size: 14px;
+    }
+
+    .car-img {
+        height: 220px;
+    }
+
+    #lightbox {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    #lightbox img {
+        max-width: 70vw;
+        max-height: 65vh;
+    }
+
+    #lightbox button {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    #lb-close {
+        top: 15px;
+        right: 15px;
+    }
+
+}
+
+
+@media screen and (max-width: 1024px) {
+
+    .footer {
+        padding: 35px 25px;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+}
+
+@media screen and (max-width: 767px) {
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        padding: 30px 15px;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .footer div {
+        width: 100%;
+    }
+
+    .footer h4 {
+        font-size: 17px;
+    }
+
+    .footer p {
+        font-size: 13px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+
+}
 
